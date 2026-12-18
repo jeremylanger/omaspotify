@@ -2,6 +2,7 @@ import QtQuick
 import Quickshell
 import Quickshell.Io
 import qs.Commons
+import qs.Commons as Commons
 
 // Live spectrum for the expanded now-playing view.
 //
@@ -26,9 +27,9 @@ Item {
   property string scriptPath: ""
   property int barCount: 48
   property string mode: "bars"
-  property color barColor: Color.accent
-  property color foreground: Color.foreground
-  property color muted: Color.muted
+  property color barColor: Commons.Color.accent
+  property color foreground: Commons.Color.foreground
+  property color muted: Commons.Color.muted
   property string fontFamily: Style.font.family
   property real barGap: Style.space(4)
 

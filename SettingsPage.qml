@@ -1,6 +1,7 @@
 import QtQuick
 import QtQuick.Controls
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 import "Api.js" as Api
@@ -112,7 +113,7 @@ Item {
         Text {
           width: parent.width
           text: page.panel.connectionErrorText()
-          color: Color.urgent
+          color: Commons.Color.urgent
           font.family: page.panel.fontFamily
           font.pixelSize: Style.font.bodySmall
           wrapMode: Text.WordWrap
